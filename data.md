@@ -1,5 +1,5 @@
 * React Native 공식 문서
-	https://reactnative.dev/docs/getting-started
+	> https://reactnative.dev/docs/getting-started
 * Expo
 	Expo는 이미지 및 미디어 처리에 관한 다양한 예제와 API 제공
 	https://expo.dev/
