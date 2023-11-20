@@ -2,11 +2,11 @@
 > https://reactnative.dev/docs/getting-started
 * Expo
 > Expo는 이미지 및 미디어 처리에 관한 다양한 예제와 API 제공
-	https://expo.dev/
+> https://expo.dev/
 * GitHub 저장소
-	React Native Community의 GitHub 저장소에서 다양한 예제와 라이브러리를 찾을 수 있습니다. 
-	https://github.com/react-native-community
-	https://github.com/react-native-image-picker/react-native-image-picker
+> React Native Community의 GitHub 저장소에서 다양한 예제와 라이브러리를 찾을 수 있습니다. 
+> https://github.com/react-native-community
+> https://github.com/react-native-image-picker/react-native-image-picker
 * 라이브러리 및 모듈
 	react-native-swiper와 같은 라이브러리를 사용하면 이미지를 슬라이드 형식으로 넘길 수 있습니다. 
 	https://github.com/leecade/react-native-swiper
